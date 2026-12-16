@@ -1,11 +1,12 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+#include <arpa/inet.h>
+#include <sys/socket.h>
 
-<stdio.h>
-<stdlib.h>
-<string.h>
-<unistd.h>
-<arpa/inet.h>
-<sys/socket.h>
-
+#define PORT 8080
+#define BUFFER_SIZE 4096
 
 
 int main(void) {
